@@ -1,0 +1,48 @@
+[1/15] 6626 n_sent=9 elapsed=32s
+[2/15] 9699 n_sent=7 elapsed=58s
+[3/15] 7404 n_sent=8 elapsed=87s
+[4/15] 8367 n_sent=5 elapsed=107s
+[5/15] 11065 n_sent=14 elapsed=156s
+[6/15] 14187 n_sent=6 elapsed=174s
+[7/15] 12381 n_sent=13 elapsed=206s
+[8/15] 17454 n_sent=7 elapsed=226s
+[9/15] 12390 n_sent=7 elapsed=246s
+[10/15] 14523 n_sent=5 elapsed=261s
+[11/15] 3214 n_sent=5 elapsed=279s
+[12/15] 4403 n_sent=7 elapsed=304s
+[13/15] 4285 n_sent=5 elapsed=322s
+[14/15] 3481 n_sent=11 elapsed=362s
+[15/15] 1877 n_sent=6 elapsed=387s
+{
+ "responses": 15,
+ "sentences": 115,
+ "usable_claims": 227,
+ "claims_per_sentence": 1.9739130434782608,
+ "sentence_status": {
+  "ok": 104,
+  "no_claim": 11
+ },
+ "claim_status": {
+  "valid": 152,
+  "novel_content": 73,
+  "copy_of_sentence": 2
+ },
+ "server_load_seconds": 8.1,
+ "wall_seconds": 387.4,
+ "seconds_per_sentence_mean": 3.3624956521739136,
+ "seconds_per_sentence_p90": 4.0582,
+ "output_tokens_per_second": 10.32876719413893,
+ "prompt_tokens_mean": 3307.1304347826085,
+ "gpu_mem_used_peak_mib(device-level, nvidia-smi)": 3122,
+ "n_ctx": 4096,
+ "kv_cache": "f16",
+ "server_props_excerpt": {
+  "build_info": "b13346-38d6b2bd4",
+  "total_slots": 1,
+  "model_path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\unsloth--Qwen3-4B-Instruct-2507-GGUF\\a06e946bb6b655725eafa393f4a9745d460374c9\\Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "fresh_sentences": 115,
+ "cached_sentences": 0,
+ "code_version": "7e4985d9a5cd7be2",
+ "config_hash": "6b556a98ad5d65b6"
+}

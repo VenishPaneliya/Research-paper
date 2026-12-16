@@ -1,0 +1,15 @@
+{
+  "bf16_seconds": 27.8,
+  "fp32_device": "cuda",
+  "fp32_peak_allocated_mib": 3251.0,
+  "fp32_seconds": 83.9,
+  "gate": "G10a",
+  "label_flip_definition": "support at threshold 0.5 differs",
+  "label_flip_rate": 0.002,
+  "max_abs_diff": 0.04637596011161804,
+  "n_pairs": 500,
+  "p99_abs_diff": 0.017629843205213547,
+  "pass": true,
+  "share_abs_diff_le_0.02": 0.996,
+  "verifier": "v2"
+}

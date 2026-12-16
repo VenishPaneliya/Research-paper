@@ -1,0 +1,33 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/560 [00:00<?, ?it/s]Loading weights:  13%|#3        | 75/560 [00:00<00:00, 744.72it/s]Loading weights:  27%|##6       | 150/560 [00:00<00:00, 580.43it/s]Loading weights:  38%|###7      | 211/560 [00:00<00:00, 544.81it/s]Loading weights:  48%|####7     | 267/560 [00:00<00:00, 510.69it/s]Loading weights:  57%|#####6    | 319/560 [00:00<00:00, 510.68it/s]Loading weights:  66%|######6   | 371/560 [00:00<00:00, 370.60it/s]Loading weights:  74%|#######3  | 413/560 [00:00<00:00, 337.57it/s]Loading weights:  80%|########  | 450/560 [00:01<00:00, 235.40it/s]Loading weights:  86%|########5 | 480/560 [00:01<00:00, 161.90it/s]Loading weights:  90%|########9 | 503/560 [00:01<00:00, 140.14it/s]Loading weights:  93%|#########3| 522/560 [00:02<00:00, 130.35it/s]Loading weights:  96%|#########6| 538/560 [00:03<00:00, 38.85it/s] Loading weights:  99%|#########9| 557/560 [00:03<00:00, 45.78it/s]Loading weights: 100%|##########| 560/560 [00:04<00:00, 139.48it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (559 > 512). Running this sequence through the model will result in indexing errors
+{
+ "verifier": "v2",
+ "dtype": "bf16",
+ "device": "cuda",
+ "load_seconds": 13.4,
+ "cuda_free_before_mib": 3305,
+ "cuda_total_mib": 4095,
+ "weights_allocated_mib": 1537.2,
+ "peak_allocated_mib": 1992.3,
+ "peak_reserved_mib": 2134.0,
+ "pairs_total": 2069,
+ "pairs_by_role": {
+  "R": 96,
+  "S": 610,
+  "C": 1363
+ },
+ "pairs_scored_now": 2018,
+ "seconds": 111.8,
+ "pairs_per_second": 18.04,
+ "batch_size": 8,
+ "truncated_pairs": 0,
+ "unk_rate": null,
+ "frozen_params_requiring_grad": 0,
+ "process_peak_working_set_mib": 4869.1,
+ "process_rss_mib_end": 1035.3,
+ "seconds_per_pair": 0.0554,
+ "code_version": "7e4985d9a5cd7be2",
+ "config_hash": "6b556a98ad5d65b6"
+}

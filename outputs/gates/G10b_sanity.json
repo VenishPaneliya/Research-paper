@@ -1,0 +1,14 @@
+{
+  "gate": "G10b",
+  "v1_mnli_matched_500": {
+    "accuracy": 0.92,
+    "card_value": 0.912,
+    "label_mapping": "GLUE 0=entailment,1=neutral,2=contradiction == adapter (E,N,X)",
+    "pass": true
+  },
+  "v2_llm_aggrefact": {
+    "detail": "401 Client Error. (Request ID: Root=1-6b21ba23-19c3a5ef2db861ae5fdd2984;2308ddc4-9a6b-4a11-97bd-cb378ff916ca)\n\nCannot access gated repo for url https://huggingface.co/datasets/lytang/LLM-AggreFact/res",
+    "reason": "GatedRepoError: gated dataset requires an accepted licence + HF token",
+    "status": "BLOCKED"
+  }
+}

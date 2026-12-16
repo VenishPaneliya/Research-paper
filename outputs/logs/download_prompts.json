@@ -1,0 +1,18 @@
+{
+  "record": {
+    "extraction_non_qa_template.txt": {
+      "commit": "8714bca27b944b9659d6a966cdb92fb6fff8f72d",
+      "license": "Apache-2.0",
+      "path": "C:\\Users\\MSI\\OneDrive\\Desktop\\TU9 research papare\\prompts\\veriscore\\extraction_non_qa_template.txt",
+      "sha256": "b9dbfec642e9c1782db812eb043b8a780b2164562ed589b383becfc2e4d5c37e"
+    },
+    "extraction_qa_template.txt": {
+      "commit": "8714bca27b944b9659d6a966cdb92fb6fff8f72d",
+      "license": "Apache-2.0",
+      "path": "C:\\Users\\MSI\\OneDrive\\Desktop\\TU9 research papare\\prompts\\veriscore\\extraction_qa_template.txt",
+      "sha256": "6bacd4dd16226bacb84d6ec06254beacca6d6b9b5398dbc168af671247b162f8"
+    }
+  },
+  "seconds": 1.0,
+  "what": "prompts"
+}

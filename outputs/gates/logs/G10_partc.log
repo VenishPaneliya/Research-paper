@@ -1,0 +1,13 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/560 [00:00<?, ?it/s]Loading weights:   9%|9         | 52/560 [00:00<00:01, 501.13it/s]Loading weights:  18%|#8        | 103/560 [00:00<00:01, 455.02it/s]Loading weights:  27%|##7       | 153/560 [00:00<00:00, 467.26it/s]Loading weights:  38%|###7      | 212/560 [00:00<00:00, 506.87it/s]Loading weights:  48%|####7     | 266/560 [00:00<00:00, 517.70it/s]Loading weights:  58%|#####8    | 325/560 [00:00<00:00, 538.30it/s]Loading weights:  68%|######7   | 379/560 [00:00<00:00, 429.39it/s]Loading weights:  79%|#######9  | 445/560 [00:00<00:00, 473.06it/s]Loading weights:  88%|########8 | 495/560 [00:01<00:00, 427.66it/s]Loading weights:  97%|#########6| 541/560 [00:01<00:00, 254.86it/s]Loading weights: 100%|##########| 560/560 [00:02<00:00, 257.72it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (814 > 512). Running this sequence through the model will result in indexing errors
+{
+ "gate": "G10c",
+ "n_sentences": 202,
+ "pearson": 0.8041847082836754,
+ "spearman": 0.8735103773124998,
+ "mean_abs_diff": 0.11555135792287269,
+ "label_agreement_at_0.5": 0.8861386138613861,
+ "note": "Descriptive only (no pass threshold defined in G10c). Official-style chunking uses our spaCy sentences instead of NLTK sent_tokenize (NLTK not installed)."
+}

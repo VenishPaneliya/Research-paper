@@ -1,0 +1,22 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/560 [00:00<?, ?it/s]Loading weights:  12%|#2        | 68/560 [00:00<00:00, 602.72it/s]Loading weights:  23%|##3       | 129/560 [00:00<00:00, 515.96it/s]Loading weights:  32%|###2      | 182/560 [00:00<00:00, 475.57it/s]Loading weights:  41%|####1     | 232/560 [00:00<00:00, 475.89it/s]Loading weights:  50%|#####     | 280/560 [00:00<00:00, 438.38it/s]Loading weights:  58%|#####8    | 325/560 [00:00<00:00, 436.10it/s]Loading weights:  66%|######5   | 369/560 [00:00<00:00, 331.67it/s]Loading weights:  75%|#######4  | 418/560 [00:01<00:00, 369.83it/s]Loading weights:  82%|########1 | 459/560 [00:01<00:00, 377.25it/s]Loading weights:  89%|########9 | 500/560 [00:01<00:00, 324.01it/s]Loading weights:  96%|#########5| 536/560 [00:01<00:00, 167.29it/s]Loading weights: 100%|##########| 560/560 [00:02<00:00, 208.41it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (541 > 512). Running this sequence through the model will result in indexing errors
+Loading weights:   0%|          | 0/560 [00:00<?, ?it/s]Loading weights: 100%|##########| 560/560 [00:00<00:00, 8599.92it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (541 > 512). Running this sequence through the model will result in indexing errors
+{
+ "gate": "G10a",
+ "verifier": "v2",
+ "n_pairs": 500,
+ "bf16_seconds": 27.8,
+ "fp32_device": "cuda",
+ "fp32_peak_allocated_mib": 3251.0,
+ "fp32_seconds": 83.9,
+ "label_flip_definition": "support at threshold 0.5 differs",
+ "max_abs_diff": 0.04637596011161804,
+ "share_abs_diff_le_0.02": 0.996,
+ "p99_abs_diff": 0.017629843205213547,
+ "label_flip_rate": 0.002,
+ "pass": true
+}

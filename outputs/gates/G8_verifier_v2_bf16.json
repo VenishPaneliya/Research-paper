@@ -1,0 +1,10 @@
+{
+  "dtype": "bf16",
+  "gate": "G8-verifier",
+  "max_abs_diff": 0.010570526123046875,
+  "n_pairs": 100,
+  "note": "fresh run uses a different batch size/composition than the original cached run",
+  "pass": false,
+  "threshold": 0.001,
+  "verifier": "v2"
+}

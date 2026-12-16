@@ -1,0 +1,32 @@
+{
+  "current_grammar": "GRAMMAR_BULLETS_v2",
+  "current_runtime": "llama.cpp-b13346-win-cuda13.5",
+  "pass": true,
+  "pilots": {
+    "devpilot": {
+      "all_grammar_current": true,
+      "all_runtime_current": true,
+      "any_stale_key_loaded": false,
+      "sentences_loaded": 202,
+      "statuses": {
+        "no_claim": 16,
+        "ok": 186
+      }
+    },
+    "fitpilot": {
+      "all_grammar_current": true,
+      "all_runtime_current": true,
+      "any_stale_key_loaded": false,
+      "sentences_loaded": 202,
+      "statuses": {
+        "no_claim": 15,
+        "ok": 187
+      }
+    }
+  },
+  "records_by_(grammar,runtime,prompt)": {
+    "GRAMMAR_BULLETS_v1 | llama.cpp-b13346-win-cuda13.5 | claim_extraction_v1": 17,
+    "GRAMMAR_BULLETS_v2 | llama.cpp-b13346-win-cuda13.5 | claim_extraction_v1": 452
+  },
+  "total_records": 469
+}

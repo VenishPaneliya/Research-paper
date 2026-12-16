@@ -1,0 +1,29 @@
+{
+  "batch_size": 8,
+  "code_version": "7e4985d9a5cd7be2",
+  "config_hash": "6b556a98ad5d65b6",
+  "cuda_free_before_mib": 3305,
+  "cuda_total_mib": 4095,
+  "device": "cuda",
+  "dtype": "bf16",
+  "frozen_params_requiring_grad": 0,
+  "load_seconds": 11.9,
+  "pairs_by_role": {
+    "C": 796,
+    "R": 55,
+    "S": 360
+  },
+  "pairs_per_second": 19.35,
+  "pairs_scored_now": 1206,
+  "pairs_total": 1211,
+  "peak_allocated_mib": 2014.9,
+  "peak_reserved_mib": 2132.0,
+  "process_peak_working_set_mib": 4817.0,
+  "process_rss_mib_end": 2501.7,
+  "seconds": 62.3,
+  "seconds_per_pair": 0.0517,
+  "truncated_pairs": 0,
+  "unk_rate": null,
+  "verifier": "v2",
+  "weights_allocated_mib": 1537.2
+}

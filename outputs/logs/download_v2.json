@@ -1,0 +1,41 @@
+{
+  "record": {
+    "files": {
+      "config.json": {
+        "bytes": 826,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\lytang--MiniCheck-Flan-T5-Large\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3\\config.json"
+      },
+      "generation_config.json": {
+        "bytes": 112,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\lytang--MiniCheck-Flan-T5-Large\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3\\generation_config.json"
+      },
+      "pytorch_model.bin": {
+        "bytes": 3132786242,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\lytang--MiniCheck-Flan-T5-Large\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3\\pytorch_model.bin",
+        "sha256": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+        "verified": true
+      },
+      "special_tokens_map.json": {
+        "bytes": 2239,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\lytang--MiniCheck-Flan-T5-Large\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3\\special_tokens_map.json"
+      },
+      "spiece.model": {
+        "bytes": 791656,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\lytang--MiniCheck-Flan-T5-Large\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3\\spiece.model"
+      },
+      "tokenizer.json": {
+        "bytes": 2422290,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\lytang--MiniCheck-Flan-T5-Large\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3\\tokenizer.json"
+      },
+      "tokenizer_config.json": {
+        "bytes": 20917,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\lytang--MiniCheck-Flan-T5-Large\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3\\tokenizer_config.json"
+      }
+    },
+    "method": "direct-http",
+    "repo_id": "lytang/MiniCheck-Flan-T5-Large",
+    "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3"
+  },
+  "seconds": 60.9,
+  "what": "v2"
+}

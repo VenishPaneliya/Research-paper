@@ -1,0 +1,12 @@
+{
+ "responses": 15,
+ "seconds": 4.03,
+ "features_C": 71,
+ "nan_share_by_feature": {},
+ "inf_count": 0,
+ "prob_feature_range_ok": true,
+ "cache_bytes": 136179,
+ "v1_dtype": "fp32",
+ "code_version": "d2dba54106253813",
+ "config_hash": "6b556a98ad5d65b6"
+}

@@ -1,0 +1,46 @@
+{
+  "ESTIMATES": {
+    "full (all 15,090 train + 2,700 test)": {
+      "extract_hours_local": 119.72175833333336,
+      "responses": 17790,
+      "total_gpu_hours_local": 178.71566335062613,
+      "v1_hours_local": 39.914335688458905,
+      "v1_pairs": 1643084.3999999997,
+      "v2_hours_local": 19.079569328833895,
+      "v2_pairs": 1288233.2
+    },
+    "minimum_viable (fit 2,800 + dev 600 + cal 600 + test 2,700)": {
+      "extract_hours_local": 45.0891388888889,
+      "responses": 6700,
+      "total_gpu_hours_local": 67.3071919308148,
+      "v1_hours_local": 15.032380500993517,
+      "v1_pairs": 618811.9999999999,
+      "v2_hours_local": 7.185672540932384,
+      "v2_pairs": 485169.3333333333
+    }
+  },
+  "MEASURED": {
+    "claims_per_sentence": 1.9633911368015415,
+    "extract_peak_gpu_mib": 3185,
+    "extract_seconds_per_sentence": 3.5010115606936423,
+    "pilot_responses": 75,
+    "sentences_per_response": 6.92,
+    "v1_pairs_per_response": {
+      "C": 47.04,
+      "COV": 6.36,
+      "FAITH": 13.586666666666666,
+      "R": 3.3333333333333335,
+      "S": 22.04
+    },
+    "v1_pairs_per_second": 11.434797184042909,
+    "v1_peak_alloc_mib": 2737.5,
+    "v2_pairs_per_response": {
+      "C": 47.04,
+      "R": 3.3333333333333335,
+      "S": 22.04
+    },
+    "v2_pairs_per_second": 18.755274261603375,
+    "v2_peak_alloc_mib": 2014.9
+  },
+  "NOTE": "ESTIMATES are linear extrapolations of pilot throughput (small samples, warm GPU, current RAM pressure). Throughput on long runs (thermal throttling, other apps) may differ."
+}

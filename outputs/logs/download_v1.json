@@ -1,0 +1,40 @@
+{
+  "record": {
+    "files": {
+      "added_tokens.json": {
+        "bytes": 18,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\hf\\models--MoritzLaurer--DeBERTa-v3-large-mnli-fever-anli-ling-wanli\\snapshots\\b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7\\added_tokens.json"
+      },
+      "config.json": {
+        "bytes": 1056,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\hf\\models--MoritzLaurer--DeBERTa-v3-large-mnli-fever-anli-ling-wanli\\snapshots\\b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7\\config.json"
+      },
+      "model.safetensors": {
+        "bytes": 870182606,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\hf\\models--MoritzLaurer--DeBERTa-v3-large-mnli-fever-anli-ling-wanli\\snapshots\\b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7\\model.safetensors",
+        "sha256": "c03cd208bf920b4fbbb182a0535859a566e8acc3477d2b536bf87b769978524b",
+        "verified": true
+      },
+      "special_tokens_map.json": {
+        "bytes": 156,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\hf\\models--MoritzLaurer--DeBERTa-v3-large-mnli-fever-anli-ling-wanli\\snapshots\\b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7\\special_tokens_map.json"
+      },
+      "spm.model": {
+        "bytes": 2464616,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\hf\\models--MoritzLaurer--DeBERTa-v3-large-mnli-fever-anli-ling-wanli\\snapshots\\b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7\\spm.model"
+      },
+      "tokenizer.json": {
+        "bytes": 8648889,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\hf\\models--MoritzLaurer--DeBERTa-v3-large-mnli-fever-anli-ling-wanli\\snapshots\\b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7\\tokenizer.json"
+      },
+      "tokenizer_config.json": {
+        "bytes": 395,
+        "path": "C:\\Users\\MSI\\hmg_store\\models\\hf\\models--MoritzLaurer--DeBERTa-v3-large-mnli-fever-anli-ling-wanli\\snapshots\\b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7\\tokenizer_config.json"
+      }
+    },
+    "repo_id": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+    "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7"
+  },
+  "seconds": 119.5,
+  "what": "v1"
+}

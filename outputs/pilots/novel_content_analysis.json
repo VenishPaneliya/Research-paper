@@ -1,0 +1,224 @@
+{
+  "false_positive_share_of_flags(lexical/inflectional)": 0.5833333333333333,
+  "files_other_than_validate/extractor_mentioning_novel_content": [],
+  "flag_rate": 0.3181818181818182,
+  "flagged_novel_content": 252,
+  "influences_features_or_labels": false,
+  "lemma_check_rate": 0.13257575757575757,
+  "note": "Residual 'novel' lemmas are NOT evidence of invented facts (paraphrase, world-knowledge words, resolved references from outside the window). Invention is measured only by human code D2.",
+  "pilots": [
+    "devpilot",
+    "fitpilot"
+  ],
+  "residual_examples": [
+    {
+      "claim": "Chipotle Mexican Grill falls under the category of Mexican cuisine.",
+      "novel_lemmas": [
+        "cuisine"
+      ],
+      "sentence": "It falls under the categories of Mexican, Restaurants, and Fast Food."
+    },
+    {
+      "claim": "Chipotle Mexican Grill is categorized as fast food.",
+      "novel_lemmas": [
+        "categorize"
+      ],
+      "sentence": "It falls under the categories of Mexican, Restaurants, and Fast Food."
+    },
+    {
+      "claim": "Chipotle Mexican Grill opens at 10:30 am.",
+      "novel_lemmas": [
+        "open"
+      ],
+      "sentence": "The restaurant operates from Monday to Sunday, with opening hours from 10:30 am to 10:00 pm."
+    },
+    {
+      "claim": "Chipotle Mexican Grill closes at 10:00 pm.",
+      "novel_lemmas": [
+        "close"
+      ],
+      "sentence": "The restaurant operates from Monday to Sunday, with opening hours from 10:30 am to 10:00 pm."
+    },
+    {
+      "claim": "Domino's Pizza offers more food options beyond those listed.",
+      "novel_lemmas": [
+        "list"
+      ],
+      "sentence": "They offer a variety of food options including pizza, chicken wings, sandwiches, and more."
+    },
+    {
+      "claim": "Another customer complained about slow delivery.",
+      "novel_lemmas": [
+        "complain"
+      ],
+      "sentence": "Another customer had a similar complaint about slow delivery and missing items in their order."
+    },
+    {
+      "claim": "Another customer complained about missing items in their order.",
+      "novel_lemmas": [
+        "complain"
+      ],
+      "sentence": "Another customer had a similar complaint about slow delivery and missing items in their order."
+    },
+    {
+      "claim": "Cafe Ana serves American (New) cuisine.",
+      "novel_lemmas": [
+        "serve"
+      ],
+      "sentence": "Cafe Ana, located at 1201 Anacapa St in Santa Barbara, CA, is a versatile establishment offering a wide range of services including wine bars, bars, breakfast & brunch, bakeries, and American (New) cuisine."
+    },
+    {
+      "claim": "Cafe Ana's pastry basket is considered delicious by customers.",
+      "novel_lemmas": [
+        "consider"
+      ],
+      "sentence": "Customers have praised the cafe for its delicious food, particularly the pastry basket and cheeseburger."
+    },
+    {
+      "claim": "Cafe Ana's cheeseburger is considered delicious by customers.",
+      "novel_lemmas": [
+        "consider"
+      ],
+      "sentence": "Customers have praised the cafe for its delicious food, particularly the pastry basket and cheeseburger."
+    },
+    {
+      "claim": "On two occasions, customers reported receiving burnt breakfast items at Zizzo's Coffeehouse, which included overcooked eggs.",
+      "novel_lemmas": [
+        "include"
+      ],
+      "sentence": "On two occasions, customers reported receiving burnt breakfast items, with overcooked eggs."
+    },
+    {
+      "claim": "One positive review of Zizzo's Coffeehouse mentioned that the staff offered a treat to a customer's dog.",
+      "novel_lemmas": [
+        "mention"
+      ],
+      "sentence": "One positive review highlighted the personalized customer service, with the staff greeting the customer by name and even offering a treat to their dog."
+    },
+    {
+      "claim": "Tepeyac Taquitos is capable of accommodating groups.",
+      "novel_lemmas": [
+        "capable"
+      ],
+      "sentence": "Despite not offering parking facilities or outdoor seating, the restaurant is still a hit among customers for its take-out options and its capacity to accommodate groups."
+    },
+    {
+      "claim": "The Surtido #1 at Tepeyac Taquitos includes lettuce, tomato, onion, sour cream, and guacamole.",
+      "novel_lemmas": [
+        "include"
+      ],
+      "sentence": "Several reviews highlight the Surtido #1, also known as \"The Original,\" which offers a variety of six taquitos served with lettuce, tomato, onion, sour cream, and guacamole."
+    },
+    {
+      "claim": "Kyoto, a Japanese restaurant located at 3232 State Street, Santa Barbara, CA, specializes in sushi.",
+      "novel_lemmas": [
+        "street"
+      ],
+      "sentence": "Kyoto, a Japanese restaurant located at 3232 State St, Santa Barbara, CA, specializes in sushi and also offers vegetarian options."
+    }
+  ],
+  "still_novel_after_lemma_check": 105,
+  "top_residual_lemmas": [
+    [
+      "One",
+      14
+    ],
+    [
+      "one",
+      9
+    ],
+    [
+      "include",
+      5
+    ],
+    [
+      "serve",
+      4
+    ],
+    [
+      "street",
+      4
+    ],
+    [
+      "occur",
+      4
+    ],
+    [
+      "produce",
+      4
+    ],
+    [
+      "two",
+      3
+    ],
+    [
+      "complain",
+      2
+    ],
+    [
+      "consider",
+      2
+    ],
+    [
+      "precooked",
+      2
+    ],
+    [
+      "lead",
+      2
+    ],
+    [
+      "negotiation",
+      2
+    ],
+    [
+      "locate",
+      2
+    ],
+    [
+      "report",
+      2
+    ],
+    [
+      "know",
+      2
+    ],
+    [
+      "character",
+      2
+    ],
+    [
+      "cuisine",
+      1
+    ],
+    [
+      "categorize",
+      1
+    ],
+    [
+      "open",
+      1
+    ],
+    [
+      "close",
+      1
+    ],
+    [
+      "list",
+      1
+    ],
+    [
+      "mention",
+      1
+    ],
+    [
+      "capable",
+      1
+    ],
+    [
+      "help",
+      1
+    ]
+  ],
+  "usable_claims": 792
+}

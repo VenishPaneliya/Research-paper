@@ -1,0 +1,9 @@
+{
+  "gate": "G10c",
+  "label_agreement_at_0.5": 0.8861386138613861,
+  "mean_abs_diff": 0.11555135792287269,
+  "n_sentences": 202,
+  "note": "Descriptive only (no pass threshold defined in G10c). Official-style chunking uses our spaCy sentences instead of NLTK sent_tokenize (NLTK not installed).",
+  "pearson": 0.8041847082836754,
+  "spearman": 0.8735103773124998
+}

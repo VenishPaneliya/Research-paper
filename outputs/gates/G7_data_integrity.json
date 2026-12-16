@@ -1,0 +1,65 @@
+{
+  "gate": "G7",
+  "near_duplicate_groups_multi": 2,
+  "near_duplicate_pairs_train_test": 0,
+  "near_duplicate_pairs_within_train": 2,
+  "note": "Test label counts were NOT recomputed in Stage 5 (labels sealed); the test file identity is verified by git blob sha1.",
+  "official_test_responses_rowcount_only": 2700,
+  "official_test_sources": 450,
+  "official_train_responses": 15090,
+  "official_train_sources": 2515,
+  "raw_integrity": {
+    "response.jsonl": {
+      "expected": "f9ae5913fb9976684f3e13be3cd3465062db54cc",
+      "git_blob_sha1": "f9ae5913fb9976684f3e13be3cd3465062db54cc",
+      "ok": true,
+      "sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073"
+    },
+    "source_info.jsonl": {
+      "expected": "119277774009f110aa58596b93f9512f62594a89",
+      "git_blob_sha1": "119277774009f110aa58596b93f9512f62594a89",
+      "ok": true,
+      "sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+    }
+  },
+  "split_counts": {
+    "cal": {
+      "by_task": {
+        "Data2txt": 798,
+        "QA": 756,
+        "Summary": 708
+      },
+      "hallucinated": 1017,
+      "prevalence": 0.4496,
+      "responses": 2262,
+      "sources": 377
+    },
+    "dev": {
+      "by_task": {
+        "Data2txt": 792,
+        "QA": 756,
+        "Summary": 720
+      },
+      "hallucinated": 1007,
+      "prevalence": 0.444,
+      "responses": 2268,
+      "sources": 378
+    },
+    "fit": {
+      "by_task": {
+        "Data2txt": 3708,
+        "QA": 3522,
+        "Summary": 3330
+      },
+      "hallucinated": 4697,
+      "prevalence": 0.4448,
+      "responses": 10560,
+      "sources": 1760
+    }
+  },
+  "split_manifest": "C:\\Users\\MSI\\OneDrive\\Desktop\\TU9 research papare\\data\\splits\\ragtruth_splits_v1.csv",
+  "split_manifest_sha256": "fb52e9678158a8f342884db41c647fcc3b470d5042b065c4e59ba16fc37266d2",
+  "split_seed": 20261216,
+  "test_labels_present_in_processed": false,
+  "train_test_pairs_sample": []
+}

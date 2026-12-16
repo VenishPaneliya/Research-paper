@@ -1,0 +1,23 @@
+{
+  "consistency_rate": 1.0,
+  "consistent": 2268,
+  "gate": "G6-projection",
+  "pass": true,
+  "pass_threshold": 0.995,
+  "responses": 2268,
+  "seconds": 75.3,
+  "segmentation_invariant_failures": 0,
+  "sentences_per_response": {
+    "max": 34,
+    "mean": 7.194003527336861,
+    "median": 7.0,
+    "p90": 12.0,
+    "share_over_64": 0.0
+  },
+  "spans_crossing_sentence_boundary": 68,
+  "spans_total": 1877,
+  "spans_unmatched": 0,
+  "split": "dev",
+  "violation_examples": [],
+  "violations": 0
+}

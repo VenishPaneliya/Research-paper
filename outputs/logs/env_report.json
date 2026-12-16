@@ -1,0 +1,29 @@
+{
+  "bf16": true,
+  "capability": [
+    8,
+    6
+  ],
+  "cpu_logical": 16,
+  "cpu_physical": 10,
+  "cuda_available": true,
+  "cuda_free_mib": 3305,
+  "cuda_total_mib": 4095,
+  "disk_free_gb": 454.9,
+  "executable": "C:\\Users\\MSI\\.venvs\\hmg\\Scripts\\python.exe",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "numpy": "2.4.6",
+  "nvidia_smi": "NVIDIA GeForce RTX 2050, 8.6, 4096 MiB, 0 MiB, 621.24",
+  "pandas": "3.1.2",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "pyarrow": "26.0.1",
+  "python": "3.11.15 (main, Jun  2 2026, 22:29:49) [MSC v.1944 64 bit (AMD64)]",
+  "ram_available_gb": 3.79,
+  "ram_total_gb": 15.71,
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1",
+  "spacy": "3.8.21",
+  "torch": "2.14.1+cu126",
+  "torch_cuda": "12.6",
+  "transformers": "5.27.1"
+}
