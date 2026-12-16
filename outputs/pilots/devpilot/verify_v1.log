@@ -1,0 +1,33 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:  16%|#5        | 63/394 [00:00<00:00, 625.87it/s]Loading weights:  32%|###1      | 126/394 [00:00<00:00, 411.47it/s]Loading weights:  44%|####3     | 172/394 [00:00<00:00, 366.61it/s]Loading weights:  54%|#####3    | 211/394 [00:00<00:00, 358.61it/s]Loading weights:  63%|######3   | 249/394 [00:00<00:00, 346.52it/s]Loading weights:  72%|#######2  | 285/394 [00:00<00:00, 333.54it/s]Loading weights:  82%|########1 | 323/394 [00:00<00:00, 336.56it/s]Loading weights:  91%|######### | 357/394 [00:01<00:00, 326.20it/s]Loading weights:  99%|#########9| 392/394 [00:01<00:00, 330.13it/s]Loading weights: 100%|##########| 394/394 [00:01<00:00, 351.62it/s]
+{
+ "verifier": "v1",
+ "dtype": "bf16",
+ "device": "cuda",
+ "load_seconds": 11.4,
+ "cuda_free_before_mib": 3305,
+ "cuda_total_mib": 4095,
+ "weights_allocated_mib": 829.8,
+ "peak_allocated_mib": 1922.7,
+ "peak_reserved_mib": 2396.0,
+ "pairs_total": 2727,
+ "pairs_by_role": {
+  "R": 99,
+  "S": 683,
+  "C": 1369,
+  "FAITH": 390,
+  "COV": 186
+ },
+ "pairs_scored_now": 2682,
+ "seconds": 87.5,
+ "pairs_per_second": 30.65,
+ "batch_size": 16,
+ "truncated_pairs": 0,
+ "unk_rate": 0.0,
+ "frozen_params_requiring_grad": 0,
+ "process_peak_working_set_mib": 2622.3,
+ "process_rss_mib_end": 2271.9,
+ "seconds_per_pair": 0.0326,
+ "code_version": "7e4985d9a5cd7be2",
+ "config_hash": "6b556a98ad5d65b6"
+}

@@ -1,0 +1,40 @@
+﻿{
+ "split_counts": {
+  "fit": {
+   "sources": 1760,
+   "responses": 10560,
+   "hallucinated": 4697,
+   "prevalence": 0.4448,
+   "by_task": {
+    "Data2txt": 3708,
+    "QA": 3522,
+    "Summary": 3330
+   }
+  },
+  "dev": {
+   "sources": 378,
+   "responses": 2268,
+   "hallucinated": 1007,
+   "prevalence": 0.444,
+   "by_task": {
+    "Data2txt": 792,
+    "QA": 756,
+    "Summary": 720
+   }
+  },
+  "cal": {
+   "sources": 377,
+   "responses": 2262,
+   "hallucinated": 1017,
+   "prevalence": 0.4496,
+   "by_task": {
+    "Data2txt": 798,
+    "QA": 756,
+    "Summary": 708
+   }
+  }
+ },
+ "near_duplicate_pairs_within_train": 2,
+ "near_duplicate_pairs_train_test": 0,
+ "split_manifest_sha256": "fb52e9678158a8f342884db41c647fcc3b470d5042b065c4e59ba16fc37266d2"
+}

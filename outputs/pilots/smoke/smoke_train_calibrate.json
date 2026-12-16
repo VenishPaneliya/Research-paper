@@ -1,0 +1,93 @@
+{
+  "WARNING": "smoke test only; tiny samples; NOT scientific evidence",
+  "all_param_counts_match_spec": {
+    "A": 2337,
+    "A-al": 2341,
+    "A-rf49": 2347,
+    "B": 2347,
+    "B-shuf": 2347,
+    "C": 2337,
+    "C-noD": 2347,
+    "SET-C": 541
+  },
+  "models": {
+    "A": {
+      "F": 30,
+      "H": 73,
+      "epochs": 18,
+      "finite": true,
+      "lr_params": 31,
+      "params": 2337,
+      "train_seconds": 5.91
+    },
+    "A-al": {
+      "F": 34,
+      "H": 65,
+      "epochs": 35,
+      "finite": true,
+      "lr_params": 35,
+      "params": 2341,
+      "train_seconds": 0.24
+    },
+    "A-rf49": {
+      "F": 49,
+      "finite": true,
+      "params": 2347
+    },
+    "B": {
+      "F": 49,
+      "H": 46,
+      "epochs": 25,
+      "finite": true,
+      "lr_params": 50,
+      "params": 2347,
+      "train_seconds": 0.06
+    },
+    "B-shuf": {
+      "F": 49,
+      "finite": true,
+      "params": 2347
+    },
+    "C": {
+      "F": 71,
+      "H": 32,
+      "checkpoint_roundtrip_equal": true,
+      "epochs": 38,
+      "finite": true,
+      "lr_params": 72,
+      "params": 2337,
+      "train_seconds": 0.09
+    },
+    "C-noD": {
+      "F": 44,
+      "H": 51,
+      "epochs": 22,
+      "finite": true,
+      "lr_params": 45,
+      "params": 2347,
+      "train_seconds": 0.06
+    },
+    "SET-C": {
+      "H": 16,
+      "d_g": 10,
+      "d_s": 29,
+      "finite": true,
+      "params": 541
+    }
+  },
+  "n": {
+    "cal": 15,
+    "dev": 30,
+    "fit": 30
+  },
+  "platt": {
+    "a": 1.2699863656880732,
+    "a_positive": true,
+    "b": 0.7146450237375338,
+    "fit_seconds": 0.005,
+    "probabilities_valid": true,
+    "split_guard": "ok (dev fit refused)",
+    "theta_dev": 0.65
+  },
+  "total_seconds": 7.6
+}

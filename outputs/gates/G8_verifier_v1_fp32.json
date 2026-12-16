@@ -1,0 +1,10 @@
+{
+  "dtype": "fp32",
+  "gate": "G8-verifier",
+  "max_abs_diff": 5.781650543212891e-06,
+  "n_pairs": 100,
+  "note": "fresh run uses a different batch size/composition than the original cached run",
+  "pass": true,
+  "threshold": 0.001,
+  "verifier": "v1"
+}

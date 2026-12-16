@@ -1,0 +1,114 @@
+{
+  "checks": {
+    "all_below_10k": true,
+    "capacity_mlp_within_1.5pct": true,
+    "capacity_set_within_1.5pct": true,
+    "equal_budget_mlp_36": true,
+    "equal_budget_set_36": true,
+    "lr_budget_13": true,
+    "model_D_params_16": true,
+    "same_seeds_all_models": true,
+    "score_caches_found": [
+      "scores_v1_bf16_cuda",
+      "scores_v1_fp32_cuda",
+      "scores_v2_bf16_cuda"
+    ],
+    "unweighted_bce": true
+  },
+  "gate": "G9",
+  "mlp": {
+    "A": {
+      "F": 30,
+      "H": 73,
+      "dev_pct": 0.0,
+      "params": 2337
+    },
+    "A-al": {
+      "F": 34,
+      "H": 65,
+      "dev_pct": 0.17,
+      "params": 2341
+    },
+    "A-rf49": {
+      "F": 49,
+      "H": 46,
+      "dev_pct": 0.43,
+      "params": 2347
+    },
+    "A-rf71": {
+      "F": 71,
+      "H": 32,
+      "dev_pct": 0.0,
+      "params": 2337
+    },
+    "B": {
+      "F": 49,
+      "H": 46,
+      "dev_pct": 0.43,
+      "params": 2347
+    },
+    "B-shuf": {
+      "F": 49,
+      "H": 46,
+      "dev_pct": 0.43,
+      "params": 2347
+    },
+    "C": {
+      "F": 71,
+      "H": 32,
+      "dev_pct": 0.0,
+      "params": 2337
+    },
+    "C-noD": {
+      "F": 44,
+      "H": 51,
+      "dev_pct": 0.43,
+      "params": 2347
+    }
+  },
+  "mlp_x4": {
+    "A": 9345,
+    "A-al": 9361,
+    "A-rf49": 9334,
+    "A-rf71": 9345,
+    "B": 9334,
+    "B-shuf": 9334,
+    "C": 9345,
+    "C-noD": 9339
+  },
+  "not_yet_checkable": [
+    "identical calibrator applied to every detector in Stage 6 runs (enforced by code path)",
+    "all Stage 6 runs cite the same score-cache sha (enforced at evaluation time)"
+  ],
+  "pass": true,
+  "set": {
+    "SET-A": {
+      "H": 41,
+      "d_g": 5,
+      "d_s": 9,
+      "dev_pct": 0.0,
+      "params": 541
+    },
+    "SET-B": {
+      "H": 26,
+      "d_g": 10,
+      "d_s": 16,
+      "dev_pct": -1.48,
+      "params": 533
+    },
+    "SET-C": {
+      "H": 16,
+      "d_g": 10,
+      "d_s": 29,
+      "dev_pct": 0.0,
+      "params": 541
+    },
+    "SET-C-noD": {
+      "H": 24,
+      "d_g": 5,
+      "d_s": 18,
+      "dev_pct": -0.92,
+      "params": 536
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "chunking_identical": true,
+  "features_bit_identical": true,
+  "gate": "G8-cpu",
+  "max_abs_diff": 0.0,
+  "pass": true,
+  "segmentation_identical": true
+}

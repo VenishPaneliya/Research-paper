@@ -1,0 +1,17 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:  12%|#2        | 49/394 [00:00<00:00, 434.81it/s]Loading weights:  24%|##3       | 93/394 [00:00<00:00, 346.92it/s]Loading weights:  33%|###2      | 129/394 [00:00<00:00, 319.66it/s]Loading weights:  42%|####2     | 167/394 [00:00<00:00, 332.32it/s]Loading weights:  51%|#####1    | 201/394 [00:00<00:00, 324.29it/s]Loading weights:  60%|#####9    | 235/394 [00:00<00:00, 316.54it/s]Loading weights:  68%|######7   | 267/394 [00:00<00:00, 314.87it/s]Loading weights:  76%|#######5  | 299/394 [00:00<00:00, 315.57it/s]Loading weights:  84%|########4 | 331/394 [00:01<00:00, 305.03it/s]Loading weights:  92%|#########1| 362/394 [00:01<00:00, 300.00it/s]Loading weights: 100%|##########| 394/394 [00:01<00:00, 319.72it/s]
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:   5%|4         | 19/394 [00:00<00:02, 134.56it/s]Loading weights:  18%|#8        | 72/394 [00:00<00:00, 324.16it/s]Loading weights:  27%|##7       | 108/394 [00:00<00:00, 317.44it/s]Loading weights:  36%|###6      | 142/394 [00:00<00:00, 321.26it/s]Loading weights:  45%|####4     | 176/394 [00:00<00:00, 316.39it/s]Loading weights:  53%|#####3    | 209/394 [00:00<00:00, 319.39it/s]Loading weights:  61%|######1   | 242/394 [00:00<00:00, 298.68it/s]Loading weights:  69%|######9   | 273/394 [00:00<00:00, 298.00it/s]Loading weights:  78%|#######7  | 307/394 [00:01<00:00, 303.70it/s]Loading weights:  86%|########6 | 339/394 [00:01<00:00, 299.54it/s]Loading weights:  94%|#########4| 371/394 [00:01<00:00, 301.15it/s]Loading weights: 100%|##########| 394/394 [00:01<00:00, 303.87it/s]
+{
+ "gate": "G10a",
+ "verifier": "v1",
+ "n_pairs": 500,
+ "bf16_seconds": 20.5,
+ "fp32_seconds": 52.3,
+ "fp32_device": "cuda",
+ "label_flip_definition": "argmax over (E,N,X) differs",
+ "max_abs_diff": 0.05965393781661987,
+ "share_abs_diff_le_0.02": 0.984,
+ "p99_abs_diff": 0.025827838107943535,
+ "label_flip_rate": 0.0,
+ "pass": false
+}

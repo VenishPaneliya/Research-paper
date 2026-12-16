@@ -1,0 +1,9 @@
+{
+ "gate": "G8-extractor",
+ "n_sentences": 60,
+ "identical_raw_output": 60,
+ "rate": 1.0,
+ "threshold": 0.99,
+ "pass": true,
+ "examples_of_differences": []
+}

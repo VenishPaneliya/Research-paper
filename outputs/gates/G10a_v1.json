@@ -1,0 +1,14 @@
+{
+  "bf16_seconds": 20.5,
+  "fp32_device": "cuda",
+  "fp32_seconds": 52.3,
+  "gate": "G10a",
+  "label_flip_definition": "argmax over (E,N,X) differs",
+  "label_flip_rate": 0.0,
+  "max_abs_diff": 0.05965393781661987,
+  "n_pairs": 500,
+  "p99_abs_diff": 0.025827838107943535,
+  "pass": false,
+  "share_abs_diff_le_0.02": 0.984,
+  "verifier": "v1"
+}

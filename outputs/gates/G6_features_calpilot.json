@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "B_shuf": {
+      "pass": true,
+      "response_level_terms_identical": true,
+      "responses_where_d_e_max_changed": 14
+    },
+    "dimensions": {
+      "A": 30,
+      "A-al": 34,
+      "B": 49,
+      "C": 71,
+      "C-noD": 44
+    },
+    "dimensions_pass": true,
+    "independent_rederivation": {
+      "max_abs_error": 0.0,
+      "pass": true,
+      "responses_checked": 10
+    },
+    "missing_values": {
+      "all_missing_nan_pools": true,
+      "all_missing_sentence_level_finite": true,
+      "one_sentence_without_claims_z0": 0.1111111111111111,
+      "pass": true,
+      "row_defaults_ok": true
+    },
+    "ranges": {
+      "pass": true,
+      "violations": {}
+    }
+  },
+  "gate": "G6-features",
+  "pass": true,
+  "pilot": "calpilot"
+}

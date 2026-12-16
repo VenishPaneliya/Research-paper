@@ -1,0 +1,19 @@
+{
+  "record": {
+    "assets": {
+      "cudart-llama-bin-win-cuda-13.5-x64.zip": {
+        "sha256": "c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba",
+        "verified": true
+      },
+      "llama-b13346-bin-win-cuda-13.5-x64.zip": {
+        "sha256": "b7e325910b8ad58f3965c99a102f0ba5b17aa12098c76cec483301d0a25d1b85",
+        "verified": true
+      }
+    },
+    "dir": "C:\\Users\\MSI\\hmg_store\\runtime\\llama.cpp\\b13346",
+    "llama_server": "C:\\Users\\MSI\\hmg_store\\runtime\\llama.cpp\\b13346\\llama-server.exe",
+    "tag": "b13346"
+  },
+  "seconds": 970.9,
+  "what": "llama_cpp"
+}

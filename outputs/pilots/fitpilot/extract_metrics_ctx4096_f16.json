@@ -1,0 +1,33 @@
+{
+  "cached_sentences": 0,
+  "claim_status": {
+    "copy_of_sentence": 6,
+    "novel_content": 144,
+    "valid": 252
+  },
+  "claims_per_sentence": 1.99009900990099,
+  "code_version": "6e3e22c1a241bd56",
+  "config_hash": "6b556a98ad5d65b6",
+  "fresh_sentences": 202,
+  "gpu_mem_used_peak_mib(device-level, nvidia-smi)": 3124,
+  "kv_cache": "f16",
+  "n_ctx": 4096,
+  "output_tokens_per_second": 9.747931154186405,
+  "prompt_tokens_mean": 3316.772277227723,
+  "responses": 30,
+  "seconds_per_sentence_mean": 3.5366732673267327,
+  "seconds_per_sentence_p90": 4.586900000000001,
+  "sentence_status": {
+    "no_claim": 15,
+    "ok": 187
+  },
+  "sentences": 202,
+  "server_load_seconds": 7.1,
+  "server_props_excerpt": {
+    "build_info": "b13346-38d6b2bd4",
+    "model_path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\unsloth--Qwen3-4B-Instruct-2507-GGUF\\a06e946bb6b655725eafa393f4a9745d460374c9\\Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "total_slots": 1
+  },
+  "usable_claims": 402,
+  "wall_seconds": 715.9
+}

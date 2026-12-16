@@ -1,0 +1,63 @@
+[1/30] 6619 n_sent=13 elapsed=48s
+[2/30] 9415 n_sent=12 elapsed=92s
+[3/30] 6013 n_sent=11 elapsed=142s
+[4/30] 8541 n_sent=6 elapsed=164s
+[5/30] 7340 n_sent=7 elapsed=190s
+[6/30] 6423 n_sent=4 elapsed=205s
+[7/30] 8129 n_sent=7 elapsed=231s
+[8/30] 9521 n_sent=10 elapsed=273s
+[9/30] 11576 n_sent=9 elapsed=307s
+[10/30] 5945 n_sent=6 elapsed=329s
+[11/30] 13458 n_sent=4 elapsed=344s
+[12/30] 16756 n_sent=11 elapsed=376s
+[13/30] 15668 n_sent=6 elapsed=395s
+[14/30] 12212 n_sent=6 elapsed=413s
+[15/30] 15880 n_sent=6 elapsed=429s
+[16/30] 16131 n_sent=7 elapsed=452s
+[17/30] 16105 n_sent=3 elapsed=460s
+[18/30] 15536 n_sent=2 elapsed=467s
+[19/30] 15612 n_sent=3 elapsed=477s
+[20/30] 17781 n_sent=15 elapsed=519s
+[21/30] 2991 n_sent=7 elapsed=546s
+[22/30] 4716 n_sent=4 elapsed=561s
+[23/30] 4046 n_sent=5 elapsed=578s
+[24/30] 4639 n_sent=6 elapsed=595s
+[25/30] 772 n_sent=4 elapsed=611s
+[26/30] 3245 n_sent=7 elapsed=639s
+[27/30] 126 n_sent=3 elapsed=652s
+[28/30] 2027 n_sent=8 elapsed=680s
+[29/30] 3534 n_sent=5 elapsed=699s
+[30/30] 4091 n_sent=5 elapsed=716s
+{
+ "responses": 30,
+ "sentences": 202,
+ "usable_claims": 402,
+ "claims_per_sentence": 1.99009900990099,
+ "sentence_status": {
+  "ok": 187,
+  "no_claim": 15
+ },
+ "claim_status": {
+  "valid": 252,
+  "novel_content": 144,
+  "copy_of_sentence": 6
+ },
+ "server_load_seconds": 7.1,
+ "wall_seconds": 715.9,
+ "seconds_per_sentence_mean": 3.5366732673267327,
+ "seconds_per_sentence_p90": 4.586900000000001,
+ "output_tokens_per_second": 9.747931154186405,
+ "prompt_tokens_mean": 3316.772277227723,
+ "gpu_mem_used_peak_mib(device-level, nvidia-smi)": 3124,
+ "n_ctx": 4096,
+ "kv_cache": "f16",
+ "server_props_excerpt": {
+  "build_info": "b13346-38d6b2bd4",
+  "total_slots": 1,
+  "model_path": "C:\\Users\\MSI\\hmg_store\\models\\direct\\unsloth--Qwen3-4B-Instruct-2507-GGUF\\a06e946bb6b655725eafa393f4a9745d460374c9\\Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "fresh_sentences": 202,
+ "cached_sentences": 0,
+ "code_version": "6e3e22c1a241bd56",
+ "config_hash": "6b556a98ad5d65b6"
+}
