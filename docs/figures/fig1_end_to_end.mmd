@@ -1,0 +1,33 @@
+%% Fig 1. End-to-end architecture. Legend: blue=frozen pretrained, yellow=trainable, grey dashed=cached, green=proposed
+flowchart TD
+    IN["Context C (+ question Q) and response R"]:::data --> LIN["Linearize context (Eq. 1)"]:::data
+    IN --> SEG["Sentence segmentation σ (spaCy, Eq. 2)"]:::frozen
+    SEG --> EXT["Claim extraction (Qwen3-4B-Instruct-2507, greedy)"]:::frozen
+    EXT --> CC[("claims cache")]:::cached
+    LIN --> CH["Chunking: T_c = 256, 1-sentence overlap (Eq. 3)"]:::data
+    SEG --> WIN["Response windows: T_h = 240"]:::data
+    CH --> VER["Frozen verifiers V1 (NLI) / V2 (MiniCheck), Eqs. 5-6"]:::frozen
+    WIN --> VER
+    SEG --> VER
+    CC --> VER
+    VER --> SC[("score cache")]:::cached
+    SC --> LVL["Level scores r, p_i, q_ij (Eqs. 7-10)"]:::data
+    LVL --> NORM["Clipped logit + z-score (Eqs. 11, 27)"]:::data
+    CC --> DQ["Decomposition quality φ, κ, c_lex, c_num, μ, ω (Eqs. 12-16)"]:::proposed
+    SC --> DQ
+    NORM --> DIS["Disagreement δ, D±, J, W, Δ, σ_L (Eqs. 17-23)"]:::proposed
+    DQ --> RCD["Reliability-conditioned disagreement (Eq. 24)"]:::proposed
+    DIS --> RCD
+    NORM --> POOL["Masked hierarchical pooling (Eq. 25)"]:::data
+    DIS --> POOL
+    DQ --> POOL
+    RCD --> POOL
+    POOL --> FC[("feature cache")]:::cached
+    FC --> FUS["Learnable fusion: LR / MLP-s / SET (Eqs. 28-31)"]:::trainable
+    FUS --> CAL["Platt calibration (Eq. 36)"]:::trainable
+    CAL --> OUT["P(hallucinated), decision (Eq. 38), diagnostics"]:::data
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;

@@ -1,0 +1,23 @@
+%% Fig 2. Response-, sentence- and claim-level verification hierarchy (shared chunks)
+flowchart LR
+    subgraph EVID["Shared evidence: chunks c_1..c_K"]
+      C1["c_1"]:::data
+      C2["c_2"]:::data
+      CK["c_K"]:::data
+    end
+    subgraph HYP["Hypotheses"]
+      R["Response windows W_w"]:::data
+      S["Sentences s_i"]:::data
+      A["Claims a_ij, parent π(a_ij) = i"]:::data
+    end
+    EVID --> V["Frozen verifier: max over chunks of P_E, P_X; decisive chunk k*"]:::frozen
+    HYP --> V
+    V --> RS["r = (min_w e, max_w x, n, u)"]:::data
+    V --> PS["p_i = (e, x, n, u)"]:::data
+    V --> QS["q_ij = (e, x, n, u)"]:::data
+    QS --> IMP["Claim-implied verdict: p̂_e = min_j q_e, p̂_x = max_j q_x"]:::data
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;

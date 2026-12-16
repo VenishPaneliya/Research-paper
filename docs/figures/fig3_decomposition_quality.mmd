@@ -1,0 +1,23 @@
+%% Fig 3. Claim decomposition quality assessment
+flowchart TD
+    SI["Sentence s_i + permitted context P_i = [Q] ⊕ s_(i-1) ⊕ s_i"]:::data
+    AI["Claims A_i = {a_i1..a_ik}"]:::data
+    SI --> F1["Check 1, faithfulness: NLI(P_i ⊨ a_ij) gives φ, φ^x"]:::frozen
+    AI --> F1
+    AI --> CONCAT["Deduplicate + concatenate claims"]:::data
+    CONCAT --> F2["Check 2, coverage: NLI(concat ⊨ s_i) gives κ, κ^x"]:::frozen
+    SI --> F2
+    SI --> LEX["Lexical coverage c_lex, numeric coverage c_num"]:::data
+    AI --> LEX
+    SI --> FLG["Flags: qualifier mismatch μ, unresolved reference ω, length ratio ρ"]:::data
+    AI --> FLG
+    F1 --> QV["Per-sentence quality vector (9 dims)"]:::proposed
+    F2 --> QV
+    LEX --> QV
+    FLG --> QV
+    QV -.->|"validated only against human D1-D7 codes"| HUM["Human annotation"]:::data
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;

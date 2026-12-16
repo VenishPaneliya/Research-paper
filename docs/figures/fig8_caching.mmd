@@ -1,0 +1,19 @@
+%% Fig 8. Feature caching pipeline with lineage (content-hash keys, versioned, never overwritten)
+flowchart LR
+    RAW["raw data + MANIFEST sha256"]:::data --> SEGC[("segments/vN")]:::cached
+    RAW --> CHC[("chunks/vN")]:::cached
+    SEGC --> CLC[("claims/vN + claims_raw/vN; key: prompt sha, model rev, GGUF sha, decoding")]:::cached
+    SEGC --> PAIRS[("pairs/vN")]:::cached
+    CHC --> PAIRS
+    CLC --> PAIRS
+    PAIRS --> S1C[("scores_v1/vN; key: model rev, dtype, tokenizer mode")]:::cached
+    PAIRS --> S2C[("scores_v2/vN")]:::cached
+    S1C --> FEAT[("features/vN + features_sent/vN; manifest of upstream shas")]:::cached
+    S2C --> FEAT
+    CLC --> FEAT
+    FEAT --> RUNS["runs/: models, dev/cal/test predictions, metrics"]:::trainable
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;

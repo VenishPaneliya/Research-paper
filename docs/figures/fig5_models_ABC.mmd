@@ -1,0 +1,24 @@
+%% Fig 5. Comparison of Models A, B and C (factorial design with controls)
+flowchart TB
+    GR["G-R (5)"]:::data
+    GS["G-S (12)"]:::data
+    GC["G-C (13)"]:::data
+    GD["G-D disagreement (19)"]:::proposed
+    GQ["G-Q quality (14)"]:::proposed
+    GQD["G-QD interactions (8)"]:::proposed
+    GR --> A["Model A: F = 30; MLP H = 73; 2,337 params"]:::trainable
+    GS --> A
+    GC --> A
+    A --> B["Model B = A + G-D: F = 49; H = 46; 2,347 params"]:::trainable
+    GD --> B
+    A --> CN["C-noD = A + G-Q: F = 44; H = 51; 2,347 params"]:::trainable
+    GQ --> CN
+    B --> C["Model C = A + G-D + G-Q + G-QD: F = 71; H = 32; 2,337 params (PRIMARY)"]:::proposed
+    GQ --> C
+    GQD --> C
+    A --> CTRL["Controls: A-al (34), A-rf49, A-rf71, B-shuf, MLP x4 (about 9.3k), SET-A/B/C (about 541)"]:::trainable
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;

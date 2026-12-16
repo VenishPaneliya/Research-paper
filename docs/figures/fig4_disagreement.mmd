@@ -1,0 +1,16 @@
+%% Fig 4. Cross-granularity disagreement modeling
+flowchart LR
+    P["Sentence verdict p_i"]:::data --> SC["Sentence vs claims: δ^e, δ^x (log-odds), D+, D-, J (JS), W (within-sentence range)"]:::proposed
+    Q["Claim-implied verdict p̂_i"]:::data --> SC
+    R["Response verdict r"]:::data --> RL["Response vs lower levels: Δ^RS_e, Δ^RC_e, Δ^RS_x, Δ^RC_x, σ_L"]:::proposed
+    P --> RL
+    Q --> RL
+    QV["Quality φ_min, κ"]:::proposed --> RC["Reliability-conditioned: D+·φ, D+·(1-φ), D-·κ, D-·(1-κ)"]:::proposed
+    SC --> RC
+    SC --> NOTE["Deterministic in the scores: inductive bias / alignment, NOT new information"]:::data
+    RC --> NOTE2["Requires extra observations (φ, κ): can add new information"]:::data
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;
