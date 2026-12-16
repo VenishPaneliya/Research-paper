@@ -1,0 +1,17 @@
+%% Fig 6. Training and calibration workflow (data use by split)
+flowchart LR
+    FIT["fit split (70% of train sources)"]:::data --> STD["Standardization stats, imputation means"]:::data
+    FIT --> TR["Gradient training (BCE, AdamW / L-BFGS)"]:::trainable
+    DEV["dev split (15%)"]:::data --> ES["Early stopping, grid selection (36 configs), rule L*, θ*, pilot annotation"]:::data
+    TR --> ES
+    ES --> SEEDS["Retrain 10 seeds; seed-averaged logit"]:::trainable
+    CALS["cal split (15%)"]:::data --> PL["Platt fit (a, b); secondary: temperature, isotonic"]:::trainable
+    SEEDS --> PL
+    PL --> FREEZE["Freeze SAP + configs: PREREGISTRATION.md (sha256)"]:::data
+    FREEZE --> TEST["Official test split: scored ONCE"]:::data
+    TEST --> ANN["Annotated test subset: evaluation only"]:::data
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;

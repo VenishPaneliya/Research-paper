@@ -1,0 +1,13 @@
+%% Fig 7. Inference workflow for one new example
+flowchart LR
+    X["(C, Q, R)"]:::data --> S1["Segment + extract claims (cache lookup)"]:::frozen
+    S1 --> S2["Chunk + verify R / S / C + quality pairs"]:::frozen
+    S2 --> S3["Features: levels, disagreement, quality, pooling"]:::proposed
+    S3 --> S4["Fusion z (Model C, learner L*)"]:::trainable
+    S4 --> S5["η_cal = σ(a z + b)"]:::trainable
+    S5 --> S6["ŷ = 1[η_cal ≥ θ*] + per-sentence diagnostics (with disclaimer)"]:::data
+    classDef frozen fill:#dbeafe,stroke:#1e40af,color:#0b1f4d;
+    classDef trainable fill:#fde68a,stroke:#b45309,color:#3b2600;
+    classDef cached fill:#e5e7eb,stroke:#374151,color:#111827,stroke-dasharray: 4 3;
+    classDef proposed fill:#dcfce7,stroke:#15803d,color:#052e16,stroke-width:2px;
+    classDef data fill:#ffffff,stroke:#6b7280,color:#111827;
