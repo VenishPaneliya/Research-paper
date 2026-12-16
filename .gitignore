@@ -1,0 +1,13 @@
+# editor-extension runtime files (not project content)
+.github/modernize/
+# environments / caches (large artefacts live in C:/Users/MSI/hmg_store, outside this folder)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# local pilot checkpoints
+outputs/pilots/smoke/*.pt
+# annotation keys must not be shared with annotators
+data/annotations/**/phase1_key_DO_NOT_SHARE.csv
+# never commit a pre-registration accidentally created outside Stage 6
+# (PREREGISTRATION.md is intentionally NOT ignored: it must be versioned when created)
