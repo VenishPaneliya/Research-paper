@@ -1,0 +1,55 @@
+# Pinned external assets (Stage 4 verified revisions; Stage 5 download targets).
+# All large files live OUTSIDE OneDrive under paths.store_root (see configs/default.yaml).
+dataset:
+  ragtruth:
+    repo: ParticleMedia/RAGTruth
+    commit: c103204b9ce28d6bbad859304bf30de72b8ed8fe
+    files:
+      response.jsonl: {url: "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/c103204b9ce28d6bbad859304bf30de72b8ed8fe/dataset/response.jsonl", bytes: 21458735, git_blob_sha1: f9ae5913fb9976684f3e13be3cd3465062db54cc}
+      source_info.jsonl: {url: "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/c103204b9ce28d6bbad859304bf30de72b8ed8fe/dataset/source_info.jsonl", bytes: 15117971, git_blob_sha1: 119277774009f110aa58596b93f9512f62594a89}
+    license: MIT
+
+models:
+  v1:
+    repo_id: MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli
+    revision: b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7
+    files: [config.json, model.safetensors, tokenizer.json, tokenizer_config.json, special_tokens_map.json, spm.model, added_tokens.json]
+    verify: {model.safetensors: c03cd208bf920b4fbbb182a0535859a566e8acc3477d2b536bf87b769978524b}
+  v1_base_fallback:
+    repo_id: MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
+    revision: 6f5cf0a2b59cabb106aca4c287eed12e357e90eb
+    files: [config.json, model.safetensors, tokenizer.json, tokenizer_config.json, special_tokens_map.json, spm.model, added_tokens.json]
+    verify: {model.safetensors: 06d6fd89edd4f97816831626daafbdb0b029cf63bae8edc0bccab1d64e2e7707}
+  v2:
+    repo_id: lytang/MiniCheck-Flan-T5-Large
+    revision: 96eafd01cee2d16cf81aaa2fb226b14f422a37b3
+    files: [config.json, pytorch_model.bin, tokenizer.json, tokenizer_config.json, special_tokens_map.json, spiece.model, generation_config.json]
+    verify: {pytorch_model.bin: 41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0}
+  extractor_gguf:
+    repo_id: unsloth/Qwen3-4B-Instruct-2507-GGUF
+    revision: a06e946bb6b655725eafa393f4a9745d460374c9
+    files: [Qwen3-4B-Instruct-2507-Q4_K_M.gguf]
+    verify: {Qwen3-4B-Instruct-2507-Q4_K_M.gguf: 3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597}
+    base_model: {repo_id: Qwen/Qwen3-4B-Instruct-2507, revision: cdbee75f17c01a7cc42f958dc650907174af0554}
+  extractor_fallback_gguf:   # downloaded ONLY if gate G1/G3 requires it
+    repo_id: ggml-org/SmolLM3-3B-GGUF
+    revision: 4965cb60b150737b68a0408c36aeefb65078f894
+    files: [SmolLM3-Q4_K_M.gguf]
+    verify: {SmolLM3-Q4_K_M.gguf: 8334b850b7bd46238c16b0c550df2138f0889bf433809008cc17a8b05761863e}
+    optional: true
+
+runtime:
+  llama_cpp:
+    tag: b13346
+    assets:
+      llama-b13346-bin-win-cuda-13.5-x64.zip: {url: "https://github.com/ggml-org/llama.cpp/releases/download/b13346/llama-b13346-bin-win-cuda-13.5-x64.zip", sha256: b7e325910b8ad58f3965c99a102f0ba5b17aa12098c76cec483301d0a25d1b85}
+      cudart-llama-bin-win-cuda-13.5-x64.zip: {url: "https://github.com/ggml-org/llama.cpp/releases/download/b13346/cudart-llama-bin-win-cuda-13.5-x64.zip", sha256: c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba}
+
+prompts:
+  veriscore:
+    repo: Yixiao-Song/VeriScore
+    commit: 8714bca27b944b9659d6a966cdb92fb6fff8f72d
+    license: Apache-2.0
+    files:
+      extraction_non_qa_template.txt: "https://raw.githubusercontent.com/Yixiao-Song/VeriScore/8714bca27b944b9659d6a966cdb92fb6fff8f72d/prompt/extraction_non_qa_template.txt"
+      extraction_qa_template.txt: "https://raw.githubusercontent.com/Yixiao-Song/VeriScore/8714bca27b944b9659d6a966cdb92fb6fff8f72d/prompt/extraction_qa_template.txt"
